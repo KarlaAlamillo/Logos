@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Karla Alamillo
+ Diseño Web -->
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería NFL</title>
+
+<link rel="stylesheet" href="Estilos.css">
+
+</head>
+
+<body>
+
+<div id="loader">
+
+<div class="field">
+
+<div class="goalpost"></div>
+
+<div class="football"></div>
+
+</div>
+
+<div class="yard-bar">
+
+<div class="yard-progress"></div>
+
+</div>
+
+<p id="yard-text">0 YARDAS</p>
+
+</div>
+
+<h1><span>Galería NFL</span></h1>
+
+
+
+<div class="ful-img" id="fulImgBox">
+
+<span class="close" onclick="closeImg()">✕</span>
+
+<span class="prev" onclick="changeImg(-1)">❮</span>
+
+<img id="fulImg">
+
+<span class="next" onclick="changeImg(1)">❯</span>
+
+</div>
+
+
+
+<div class="img-gallery" id="gallery"></div>
+
+
+<script src="Script.js"></script>
+
+</body>
+</html>
